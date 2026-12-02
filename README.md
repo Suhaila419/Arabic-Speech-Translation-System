@@ -8,7 +8,7 @@ The system provides a complete Speech-to-Text, Machine Translation, and Text-to-
 
 The main goal of this project is to make Arabic speech more accessible to English-speaking audiences through an integrated AI solution.
 
-## ⚙️ How It Works
+##  How It Works
 
 The system consists of three main stages:
 
@@ -98,6 +98,6 @@ Arabic Audio Upload
 }
 ```
 
-## 🎯 Project Goal
+##  Project Goal
 
 This project demonstrates the integration of multiple AI models into a practical end-to-end application, combining speech recognition, neural machine translation, and speech synthesis to build an Arabic-to-English speech translation solution.
