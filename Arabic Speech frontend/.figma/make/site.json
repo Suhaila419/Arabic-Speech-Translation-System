@@ -1,0 +1,10 @@
+{
+  "description": "This web application offers tools for detecting forgery in images, videos, and audio, alongside a chatbot that provides legal information on Egyptian Criminal Law.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

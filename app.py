@@ -10,6 +10,7 @@ import torch
 
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.middleware.cors import CORSMiddleware
 from transformers import (
     WhisperProcessor,
     WhisperForConditionalGeneration,
@@ -21,7 +22,13 @@ from peft import PeftModel
 
 
 app = FastAPI(title="Arabic Speech Translation API")
-
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 # -------------------------
 # Device
 # -------------------------
@@ -39,11 +46,7 @@ AUDIO_DIR.mkdir(exist_ok=True)
 # 1) Whisper + LoRA
 # -------------------------
 WHISPER_BASE = "openai/whisper-small"
-
-LORA_PATH = (
-    r"C:\Users\dell\Downloads\Speech Recoganization"
-    r"\results\whisper-small-lora-arabic"
-)
+LORA_PATH = "Sohaila-Elsayed/whisper-small-lora-arabic"
 
 whisper_processor = WhisperProcessor.from_pretrained(
     WHISPER_BASE,
